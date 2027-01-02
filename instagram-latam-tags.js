@@ -1,0 +1,38 @@
+// Actual caption tags from the dated public PicMany profile and Reel records.
+export const latinCaptionTags = {
+  // Brazil
+  'DgsVhyzBcvO': ["gta6"],
+  'DgoNFIayrWN': ["SalvadorCity"],
+  'DguXkzNkmVv': ["DiaDePalmeiras","DiaDeJogo","VerdãoNoCatar","FAMÍLIAPALMEIRAS","PRIMEIROCAMPEÃOMUNDIAL"],
+  'Dgtbczkh3cA': ["Améric4Verde","5omosPenta"],
+  'Dgq_6KaRp9-': ["CarnavalDaVeveta"],
+  'DgknUhFODZo': ["carnavaldaveveta","SalvadorCity","GeléiaEletrica","Tropicalia"],
+  'DgtcDVduRmQ': ["AvisaLáQueEuVou","TVGlobo"],
+  'DgtfSmdz7L5': ["pedrosampaio","premiomultishow","batecoxa"],
+  'DgtYqVXk-zs': ["FamíliaPalmeiras","Bastidores","5omosPenta"],
+  'DgtURykiP_O': ["VerdãoNoCatar"],
+  'DgusPQ-gkwl': ["VamosSãoPaulo"],
+  'DgtbA9BAikK': ["Bastidores","5omosPenta"],
+  'DgudymGiazJ': ["CoberturaCazéTV","Palmeiras","MundialNaCazéTV","cztv37"],
+  'DgtWYNVEbsv': ["Bastidores","5omosPenta"],
+  'DgucyeNgQgy': ["VerdãoNoCatar","AnivSEP"],
+  'DgubA2fFCeT': ["cztv09","Original","Palmeiras","MarlonFreitas","CoberturaCazéTV","MundialNaCazéTV"],
+  'Dguh7riE0S-': ["cztv09","Original","PlanejamentoCazéTV","MundialNaCazéTV","ElencoCazéTV","MetaIA"],
+  // Mexico
+  'DgiekU-ioxy': ["ElRetoPalette","CAMBIATULOOKCONPALETTE","PaletteTinte"],
+  'Dgp5XU0xkTf': ["NavidadMelancolicaDeluxe"],
+  'DglYWQXRYBu': ["ThaliaSodi","NuevaColección","PriceShoes"],
+  'Dgg3fgxN0E_': ["fortnite","token","onepiece"],
+  'DgtGiQWNY_K': ["CocaColaNavidad"],
+  'DgtRBSLxGMN': ["RedBull","TeDaAaalas"],
+  'Dgt4tehkxNG': ["MásAcciónMásDiversión"],
+  'DgtZxinBkab': ["LaFranjaNosUne"],
+  'DgtiUVwtbyc': ["Apertura2026","FinalVaronilAP26","FanLigaBBVAMX"],
+  'DgtdLhKMJBc': ["AdivinaElGol","LaFiestaDeLaAfición"],
+  'DgtkDHYuHMA': ["ElDicho","ComoDiceElDicho","ViX","Televisa","Drama","RC","S"],
+  'DgthheRu41x': ["ElChavoDel8","LasEstrellas","S","Meme"],
+  'Dgtgrc-KiZi': ["LaRosa","LaRosaDeGuadalupe","Televisa","Drama"],
+  'DgtZvs3BNsl': ["LaRosa","LaRosaDeGuadalupe","S","RC"],
+  'DgtQlxfu_i-': ["VIX","LasEstrellas","s","meme"],
+};
+

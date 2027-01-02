@@ -1,0 +1,75 @@
+export const globalInstagramReports = {
+  day: {
+    source: 'Vosscore',
+    sourceUrl: 'https://vosscore.com/en/digest/instagram',
+    asOfDate: '2026-12-09',
+    coveredHours: 24,
+    description: 'Selected public Reels from Vosscore’s December 9 digest of uploads in the previous 24 hours. Video ages reflect the time of collection.',
+    rows: [
+      {
+        id: 'DgsXq_mOJNp', title: 'Oggy and the Cockroaches clip', channel: '@allmoneyupped',
+        views: 14_700_000, likes: 423_800, approximate: true, ageLabel: '21h old',
+        sourcePublishedOn: '2026-12-08', sourceUrl: 'https://vosscore.com/trend/ig_DgsXq_mOJNp',
+      },
+      {
+        id: 'Dgr1NOqR6Rp', title: 'Fox steals the waterfall shot', channel: '@wentao_guo',
+        views: 11_000_000, likes: 927_900, approximate: true, ageLabel: '17h old',
+        sourcePublishedOn: '2026-12-08', sourceUrl: 'https://vosscore.com/trend/ig_Dgr1NOqR6Rp',
+      },
+      {
+        id: 'DgpjFFBtf16', title: 'Emoji-captioned viral clip', channel: '@kddjwh1',
+        views: 7_400_000, likes: 165_600, approximate: true, ageLabel: '22h old',
+        sourcePublishedOn: '2026-12-08', sourceUrl: 'https://vosscore.com/trend/ig_DgpjFFBtf16',
+      },
+      {
+        id: 'Dgqcmp3NMvJ', title: 'A sports mishap caught on camera', channel: '@sportscenter',
+        views: 7_400_000, likes: 424_700, approximate: true, ageLabel: '15h old',
+        sourcePublishedOn: '2026-12-08', sourceUrl: 'https://vosscore.com/trend/ig_Dgqcmp3NMvJ',
+      },
+      {
+        id: 'Dgr0jNMT0Bz', title: 'A talking dog would rather text', channel: '@m.a.n.g.o__o',
+        views: 5_700_000, likes: 245_100, approximate: true, ageLabel: '23h old',
+        sourcePublishedOn: '2026-12-08', sourceUrl: 'https://vosscore.com/trend/ig_Dgr0jNMT0Bz',
+      },
+      {
+        id: 'DgsTpsrhPtF', title: 'When the kids try to help', channel: '@daniellabelle1',
+        views: 3_800_000, likes: 128_900, approximate: true, ageLabel: '21h old',
+        sourcePublishedOn: '2026-12-08', sourceUrl: 'https://vosscore.com/trend/ig_DgsTpsrhPtF',
+      },
+      {
+        id: 'DgrYPVnugBp', title: 'Short comedy skit', channel: '@freetraplorswift',
+        views: 3_200_000, likes: 204_700, approximate: true, ageLabel: '21h old',
+        sourcePublishedOn: '2026-12-08', sourceUrl: 'https://vosscore.com/trend/ig_DgrYPVnugBp',
+      },
+    ],
+  },
+  week: {
+    source: 'Buzzlytics · Trari · Vosscore',
+    sourceUrl: 'https://www.buzzlytics.io/data/most-viewed/instagram',
+    asOfDate: '2026-12-09',
+    coveredHours: 168,
+    description: 'Selected public Reels published December 2–9. Buzzlytics tracked 760 uploads from 177 creators. Additional videos use figures reported by Trari and Vosscore.',
+    rows: [
+      {
+        id: 'DglLVJboslc', title: 'Babydoll dance with The Rock and Kevin Hart', channel: '@jamiemiller',
+        views: 32_400_000, likes: 1_360_000, approximate: true, publishedAt: '2026-12-05',
+        likesLowerBound: true, likesReportedOn: '2026-12-07',
+        likesSourceUrl: 'https://www.thekhaliseum.com/news/the-rock-grins-kevin-hart-refuses-to-crack-the-jumanji-duo-crashe',
+      },
+      { id: 'Dgc80cTzs28', title: 'IShowSpeed introduces his sportswear brand', channel: '@ishowspeed', views: 20_821_850, likes: 1_078_783, publishedAt: '2026-12-03', sourceUrl: 'https://trari.com/en/c/ishowspeed/' },
+      { id: 'DgrrkuvhLMF', title: 'Dancing cat gets caught in the act (AI)', channel: '@sillyneural', views: 18_100_000, likes: 1_100_000, approximate: true, publishedAt: '2026-12-08', sourceUrl: 'https://vosscore.com/trend/ig_DgrrkuvhLMF' },
+      { id: 'Dgft0dTBm9O', title: 'Fahimeh Family Reel', channel: '@fahimehfamily', views: 3_600_000, likes: null, approximate: true, ageLabel: '5 days old' },
+      { id: 'DggEt0MBbcN', title: 'Classroom tsundere meme', channel: '@duolingo', views: 2_500_000, likes: 160_000, approximate: true, publishedAt: '2026-12-03' },
+      { id: 'DgiLJG8iMM9', title: 'The aura of being prepared', channel: '@duolingodeutschland', views: 2_200_000, likes: 156_000, approximate: true, publishedAt: '2026-12-04' },
+      { id: 'DgdNS9WARA2', title: 'Snow-day video idea', channel: '@airat_shakurov', views: 2_100_000, likes: 96_300, approximate: true, publishedAt: '2026-12-02' },
+      { id: 'DgoBAeJvDrV', title: 'George Kittle’s comic moment', channel: '@usatodaysports', views: 1_600_000, likes: 26_500, approximate: true, publishedAt: '2026-12-06' },
+      { id: 'DgdYDn-vfBG', title: 'A Dune-themed lunch joke', channel: '@kfc', views: 1_600_000, likes: 80_900, approximate: true, publishedAt: '2026-12-02' },
+      { id: 'DgcjHP8TZio', title: 'Short comedy sketch', channel: '@khuri_bhai_', views: 1_600_000, likes: 69_300, approximate: true, publishedAt: '2026-12-02' },
+      { id: 'Dgfo-wDgyV-', title: 'Alex Warren on making Christmas music', channel: '@alexwarren', views: 1_400_000, likes: 157_000, approximate: true, publishedAt: '2026-12-03' },
+      { id: 'Dge4l-DoSa2', title: 'Ben Stiller’s Marlon Brando reaction', channel: '@comparethemarket', views: 1_100_000, likes: 1_300, approximate: true, publishedAt: '2026-12-03' },
+      { id: 'DghjCU2RfVe', title: 'A snack too tempting to skip', channel: '@marmite', views: 956_000, likes: 3_200, approximate: true, publishedAt: '2026-12-04' },
+      { id: 'Dgez51HyHCm', title: 'December investing joke', channel: '@duolingokorea', views: 858_000, likes: 37_200, approximate: true, publishedAt: '2026-12-03' },
+      { id: 'DgjgCKNRoJE', title: 'The Real Housewives of Atlanta arrive', channel: '@hungryhomegirl', views: 604_000, likes: 9_000, approximate: true, publishedAt: '2026-12-06' },
+    ],
+  },
+};

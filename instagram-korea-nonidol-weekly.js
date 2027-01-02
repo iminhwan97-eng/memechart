@@ -1,0 +1,60 @@
+const tvnSource = 'https://tvn.cjenm.com/ko/broadcast/SOChannel/tvn/';
+const countrySources = {
+  netflixkr: 'https://about.netflix.com/ko/news/expanding-our-presence-in-korea-netflix-production-facilities',
+  hollyacai_official: 'https://place.tossplace.com/seoul/seongsu-station/%ED%95%A0%EB%A6%AC%EC%95%84%EC%82%AC%EC%9D%B4-holly-acai/',
+  tvn_drama: tvnSource,
+  tvn_joy: tvnSource,
+  'tvn.official': tvnSource,
+  kbsdrama: 'https://about.kbs.co.kr/eng/index.html?stype=location',
+};
+
+// Reel ID, caption summary, account, publication date, plays, likes, and caption tags.
+// Counts and dates follow the December 9 PicMany profile snapshots.
+const reels = [
+  ['DgrWT4ViwHn', '솔로지옥 출연자와 기프트 속 캐릭터의 연결', 'netflixkr', '2026-12-08', 1_500_000, 79_900,
+    ['기프트', 'Gift']],
+  ['DgpDhaVPeFR', '한가인의 성수동 과일찹쌀떡 상황극', 'hollyacai_official', '2026-12-07', 1_300_000, 20_600,
+    ['한가인', '자만추', '성수', '할리아사이', '과일찹쌀떡']],
+  ['Dgo7NnARPwr', '기프트 속 김우빈과 이광수의 우정', 'netflixkr', '2026-12-07', 328_000, 8_700,
+    ['기프트', 'Gift']],
+  ['Dgp70Dhhatf', '흑백요리사 시즌3 식당 대결 예고', 'netflixkr', '2026-12-07', 322_000, 5_800,
+    ['흑백요리사_요리계급전쟁3', 'CulinaryClassWars3']],
+  ['DgpFzXsTM78', '기프트에서 등장한 SS급 야구 재능', 'netflixkr', '2026-12-07', 309_400, 12_100,
+    ['기프트', 'Gift']],
+  ['DgtMUKtuq16', '영화 호프에서 다시 보고 싶은 장면', 'netflixkr', '2026-12-08', 186_900, 3_400,
+    ['호프', 'Hope']],
+  ['DgsOOhBSGRA', '두번째 시그널 4화 예고', 'tvn_drama', '2026-12-08', 149_900, 3_700,
+    ['즐거움엔20tvN', '두번째시그널', 'SignalPart2']],
+  ['DgnBPX2i7RZ', '기프트 3화 덕천고 야구부 예고', 'tvn_drama', '2026-12-06', 125_300, 3_900,
+    ['즐거움엔20tvN', '기프트', 'GIFT']],
+  ['DgoJsxvhra6', '사랑이 온다 38화 예고', 'kbsdrama', '2026-12-07', 110_400, 1_800,
+    ['KBS', '사랑이온다', 'LoveontheMenu', '하석진', '안희연']],
+  ['DgrlCzlBsU2', '무쇠소녀단 선수들의 tvN 시청 체크인', 'tvn.official', '2026-12-08', 75_100, 6_800,
+    ['무쇠소녀단3', '20tvN즐거움체크인', '즐거움시청체크인', '즐거움엔20tvN']],
+  ['Dgq5P6NhYB6', '거짓말 거짓말 거짓말 속 아역 배우 박소이', 'kbsdrama', '2026-12-08', 61_300, 1_400,
+    ['KBS', '사운드트랙', '거짓말거짓말거짓말', 'Lielielie', '서지혜', '서범준', '박소이']],
+  ['Dgq4e06gnNW', '보검 매직컬2 마사지 베드에서 안 잔다는 할머니', 'tvn_joy', '2026-12-08', 47_400, 861,
+    ['tvN', '보검매직컬2', '즐거움엔20tvN', '스트리밍은TVING']],
+  ['Dgo8zfUTFrm', '가을 아침 배우들의 촬영 비하인드', 'kbsdrama', '2026-12-07', 45_900, 718,
+    ['KBS', '사운드트랙', '가을아침', 'AutumnMorning', '박세완', '이동하', '이승룡']],
+  ['Dgqu7n8B8wu', '금지된 여자 대본 리딩 비하인드', 'kbsdrama', '2026-12-08', 40_800, 570,
+    ['KBS', '금지된여자', 'TheUninvited', '오윤아', '안솔빈', '신용석', '정선경']],
+  ['Dgkf7LwTllv', '문무 8화 예고', 'kbsdrama', '2026-12-05', 32_000, 740,
+    ['KBS', '문무', 'SwordSilence', '이현욱', '장혁', '김강우', '박성웅']],
+  ['Dgq49JtgQ2v', '보검 매직컬2의 손님 응대 소동', 'tvn_joy', '2026-12-08', 24_400, 826,
+    ['tvN', '보검매직컬2', '즐거움엔20tvN', '스트리밍은TVING']],
+];
+
+export const koreaNonIdolWeeklyRows = reels.map(([id, title, account, publishedAt, views, likes, captionHashtags]) => ({
+  id,
+  title,
+  channel: `@${account}`,
+  publishedAt,
+  views,
+  likes,
+  captionHashtags,
+  approximate: true,
+  sourceUrl: `https://picmany.com/${account === 'tvn.official' ? 'tvn_joy' : account}`,
+  channelCountry: 'KR',
+  channelCountrySource: countrySources[account],
+}));

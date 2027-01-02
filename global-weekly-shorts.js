@@ -1,0 +1,40 @@
+export const globalWeeklyShorts = {
+  source: 'Buzzlytics and ChartsList',
+  sourceUrl: 'https://jellyroll.dormroomllc.io/data/most-viewed/youtube',
+  description: 'Selected from Buzzlytics’s Dec 2–9 sample of 145 Shorts and ChartsList’s seven-day sample from 22 markets.',
+  asOfDate: '2026-12-09',
+  coveredHours: 168,
+  rows: [
+    { id: 'EuOvHh3rUIw', title: 'Sorry ⚡', channel: '@gneef', views: 16_700_000, likes: null, approximate: true, publishedAt: '2026-12-06' },
+    { id: '34zsuyQn_W0', title: 'Angry Birds challenge in real life', channel: '@mrbeast', views: 7_500_000, likes: null, approximate: true, publishedAt: '2026-12-04' },
+    { id: '54taxSOlLe0', title: 'A gaming win with Balun', channel: '@ishowspeed', views: 2_000_000, likes: null, approximate: true, publishedAt: '2026-12-02' },
+    { id: 'RUEGdJYIR-8', title: 'What the GTA 6 map is hiding', channel: '@gameplayrj', views: 559_000, likes: 13_900, approximate: true, publishedAt: '2026-12-02' },
+    { id: 'XvBBLUSc5tE', title: 'Follow the leader', channel: '@andreachinibr', views: 465_000, likes: 3_700, approximate: true, publishedAt: '2026-12-03' },
+    { id: 'c70EzR2WDNk', title: 'Charging by the hour for a reboot', channel: '@servicenowdevprogram', views: 246_000, likes: 13_400, approximate: true, publishedAt: '2026-12-02' },
+    { id: 'qg_Eygd5I5U', title: 'First time at Jingle Ball', channel: '@kyliecantrall', views: 46_600, likes: 4_100, approximate: true, publishedAt: '2026-12-02' },
+    { id: 'O3MVeXjdK_E', title: 'Southampton F.C. and an animal teammate', channel: '@comparethemeerkat', views: 14_600, likes: 51, approximate: true, publishedAt: '2026-12-03' },
+    { id: '5S30-nNLPXk', title: 'Digging an underground base, day 13', channel: '@justadiggertoo', views: 6_300, likes: 742, approximate: true, publishedAt: '2026-12-08' },
+    { id: 'HBwnGXUOPfw', title: 'Unusual tattoo reaction', channel: '@stevewilldoitvibes', views: 3_900, likes: 35, approximate: true, publishedAt: '2026-12-02' },
+    { id: 'mEHSwFIYr3g', title: 'Grandma catches the prank', channel: '@ghostcountryboy', views: 3_200, likes: 47, approximate: true, publishedAt: '2026-12-03' },
+    {
+      id: 'S702LN6TqqY', title: 'Waking up Dad with a drum', channel: 'Tenderwick',
+      views: 19_071_652, likes: 60_963, publishedAt: '2026-12-03', observedAt: '2026-12-09T09:15:00Z',
+      sourceUrl: 'https://chartslist.com/youtube/video/S702LN6TqqY/the-funniest-way-to-wake-up-dad-shorts-familyfun/',
+    },
+    {
+      id: 'SjQpKIbaIoI', title: 'The close friend', channel: '1RBLXray',
+      views: 18_373_920, likes: 290_991, publishedAt: '2026-12-03', observedAt: '2026-12-09T09:15:00Z',
+      sourceUrl: 'https://chartslist.com/youtube/video/SjQpKIbaIoI/the-close-friend/',
+    },
+    {
+      id: '7xFiswvSRyI', title: 'John Wick meets Death', channel: 'DedeBaykuş',
+      views: 15_693_149, likes: 284_406, publishedAt: '2026-12-03', observedAt: '2026-12-09T09:15:00Z',
+      sourceUrl: 'https://chartslist.com/youtube/video/7xFiswvSRyI/when-death-meets-the-baba-yaga-john-wick-shorts/',
+    },
+    {
+      id: 'uQpN38hIOSM', title: 'A throwback to Roman', channel: 'Clipcity',
+      views: 14_761_663, likes: 414_005, publishedAt: '2026-12-03', observedAt: '2026-12-09T09:15:00Z',
+      sourceUrl: 'https://chartslist.com/youtube/video/uQpN38hIOSM/old-roman-was-peak-funny-funnymoments-streamerclips/',
+    },
+  ],
+};

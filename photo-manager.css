@@ -1,0 +1,32 @@
+.photo-manager { width: min(640px, calc(100vw - 24px)); }
+.photo-login { display: grid; gap: 10px; }
+.photo-login label { display: grid; gap: 5px; font-size: .85rem; font-weight: 700; }
+.photo-login input { width: 100%; min-height: 40px; padding: 6px 9px; border: 1px solid #dce2d8; border-radius: 8px; background: var(--white); color: var(--ink); }
+.photo-login a { align-self: center; color: #48601e; text-decoration: underline; font-size: .85rem; font-weight: 650; }
+.photo-help, .photo-empty, .photo-status { color: var(--muted); font-size: .83rem; }
+.photo-filter { display: flex; align-items: center; gap: 7px; margin: 10px 0; font-size: .85rem; font-weight: 700; }
+
+.photo-list { max-height: min(52vh, 460px); overflow-y: auto; margin: 0; padding: 0; list-style: none; border: 1px solid var(--line); border-radius: 11px; }
+.photo-row { position: relative; display: flex; align-items: center; gap: 11px; padding: 9px 11px; }
+.photo-row + .photo-row { border-top: 1px solid var(--line); }
+.photo-preview { position: relative; flex: 0 0 72px; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 7px; background: #edf1e9; }
+.photo-preview img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.photo-name { display: grid; flex: 1; min-width: 0; overflow-wrap: anywhere; font-size: .89rem; }
+.photo-name small { color: var(--muted); font-size: .78rem; }
+
+.photo-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.photo-actions button, .photo-pick { display: inline-flex; align-items: center; min-height: 34px; padding: 4px 10px; border: 1px solid transparent; border-radius: 7px; font-size: .81rem; font-weight: 720; cursor: pointer; }
+.photo-actions .photo-save, .photo-pick { background: #eaf6c6; border-color: #dbe8b0; color: #2d4210; }
+.photo-actions .photo-cancel { background: #eef2eb; color: #354033; }
+.photo-actions button:disabled { opacity: .6; cursor: default; }
+.photo-pick:focus-within { outline: 2px solid #48601e; outline-offset: 2px; }
+.photo-footer { justify-content: space-between; margin-top: 11px; }
+.photo-status { margin-top: 10px; }
+.photo-status:empty { margin: 0; }
+.photo-status[data-state="error"] { color: #9c3825; }
+.photo-status[data-state="success"] { color: #42641b; }
+
+@media (max-width: 470px) {
+  .photo-row { flex-wrap: wrap; }
+  .photo-row .photo-actions { width: 100%; }
+}

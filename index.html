@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rank Instagram Reels, TikTok hashtags and YouTube Shorts by views gained in the last 24 hours or 7 days.">
+  <meta name="theme-color" content="#fbfbfa">
+  <title>HOT MEME | MemeChart</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./photo-manager.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="MemeChart home">MemeChart</a>
+      <div class="header-actions">
+        <button class="method-trigger photo-manager-tab" id="photo-manager-tab" type="button" aria-haspopup="dialog" aria-controls="photo-manager" lang="ko" hidden><span aria-hidden="true" data-icon="photo"></span> 사진 관리</button>
+        <button class="method-trigger" type="button" data-method><span aria-hidden="true" data-icon="info"></span> How we rank</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <section class="page-heading" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title" aria-label="HOT MEME"><span>HOT</span><span class="title-flame" data-icon="flame" aria-hidden="true"></span><span>MEME</span></h1>
+        <p>Ranked by views gained in the last 24 hours or 7 days.</p>
+      </div>
+      <div class="data-status"><span class="status-dot" aria-hidden="true"></span><span id="data-mode">Checking data</span><span class="status-divider" aria-hidden="true"></span><time id="report-date"></time></div>
+    </section>
+
+    <section class="controls" aria-label="Chart filters">
+      <div class="country-line">
+        <span class="control-label" id="country-label">Country</span>
+        <div class="region-tabs" role="group" aria-labelledby="country-label">
+          <button type="button" data-region="global" aria-pressed="false">GLOBAL</button>
+          <button type="button" data-region="us" aria-pressed="true">USA</button>
+          <button type="button" data-region="kr" aria-pressed="false">KOREA</button>
+          <button type="button" data-region="jp" aria-pressed="false">JAPAN</button>
+          <button type="button" data-region="in" aria-pressed="false">INDIA</button>
+          <button type="button" data-region="th" aria-pressed="false">THAILAND</button>
+          <button type="button" data-region="mx" aria-pressed="false">MEXICO</button>
+          <button type="button" data-region="ca" aria-pressed="false">CANADA</button>
+        </div>
+      </div>
+      <div class="platform-line">
+        <div class="platform-tabs" role="group" aria-label="Platform">
+          <button type="button" data-platform="instagram" aria-pressed="false"><span data-icon="instagram" aria-hidden="true"></span> Instagram</button>
+          <button type="button" data-platform="tiktok" aria-pressed="true"><span data-icon="tiktok" aria-hidden="true"></span> TikTok</button>
+          <button type="button" data-platform="youtube" aria-pressed="false"><span data-icon="youtube" aria-hidden="true"></span> YouTube Shorts</button>
+        </div>
+        <div class="filter-tools">
+          <div class="segmented" role="group" aria-label="Chart period">
+            <button type="button" data-window="day" aria-pressed="false">Daily</button>
+            <button type="button" data-window="week" aria-pressed="true">Last 7 days</button>
+          </div>
+          <label class="search-field">
+            <span data-icon="search" aria-hidden="true"></span><span class="sr-only">Search the chart</span>
+            <input type="search" id="query" placeholder="Search chart" autocomplete="off">
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <section id="weekly-source" class="collection-note" aria-label="Chart data source">
+      <p id="weekly-status" role="status"></p>
+      <a id="chart-alternate-link" class="feature-original" hidden></a>
+      <a id="weekly-source-link" class="feature-original" target="_blank" rel="noopener noreferrer" hidden>Source report</a>
+      <a id="data-license-link" class="feature-original" target="_blank" rel="noopener noreferrer" hidden>Data license</a>
+    </section>
+
+    <section id="summary" class="summary-grid" aria-label="Chart summary">
+      <div class="summary-card"><div><span class="summary-label" id="summary-memes-label">Items ranked</span><p><strong id="summary-memes">—</strong></p></div><span class="summary-icon summary-lemon" data-icon="layers" aria-hidden="true"></span></div>
+      <div class="summary-card" id="views-summary"><div><span class="summary-label">Most views gained</span><p><strong id="summary-posts">—</strong></p></div><span class="summary-icon summary-blue" data-icon="activity" aria-hidden="true"></span></div>
+      <div class="summary-card" id="likes-summary" hidden><div><span class="summary-label">Most likes gained</span><p><strong id="summary-reactions">—</strong></p></div><span class="summary-icon summary-pink" data-icon="heart" aria-hidden="true"></span></div>
+    </section>
+
+    <div class="dashboard-grid">
+      <section class="card ranking-card" id="rankings" aria-labelledby="chart-title">
+        <div class="card-heading">
+          <div><h2 id="chart-title">Top 15</h2><p id="period"></p></div>
+          <div class="table-tools">
+            <div class="segmented" id="shorts-view" role="group" aria-label="YouTube Shorts ranking view" hidden>
+              <button type="button" data-view="videos" aria-pressed="true">Videos</button>
+              <button type="button" data-view="memes" aria-pressed="false">Memes</button>
+            </div>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption class="sr-only" id="rank-caption">Items ranked by views gained during the selected period.</caption>
+            <thead><tr><th scope="col" class="rank-col">Rank</th><th scope="col" id="meme-heading">Video</th><th scope="col" class="number-col posts-col" id="posts-heading">Posts</th><th scope="col" class="number-col likes-col">Likes gained</th><th scope="col" class="number-col growth-col" aria-sort="descending">Views gained<small id="growth-scope" class="metric-scope" hidden>Worldwide</small></th><th scope="col" id="watch-heading" class="video-col">Watch</th></tr></thead>
+            <tbody id="rank-rows"></tbody>
+          </table>
+          <div class="empty" id="empty" hidden>No ranked items match your search.</div>
+        </div>
+      </section>
+
+      <aside class="card detail-card" id="detail" aria-label="Selected meme"></aside>
+    </div>
+
+    <footer class="site-footer"><span>MemeChart</span><span id="footer-data"></span></footer>
+    <div class="sr-only" id="announcer" aria-live="polite"></div>
+    <noscript>Enable JavaScript in your browser to use MemeChart.</noscript>
+  </main>
+
+  <dialog id="method-dialog" aria-labelledby="method-title">
+    <div class="dialog-heading"><h2 id="method-title">How we rank</h2><button class="icon-button" id="close-method" type="button" aria-label="Close"><span data-icon="close" aria-hidden="true"></span></button></div>
+    <p class="dialog-note">Rankings use the displayed source window. Daily covers 24 hours or consecutive daily reads with the dates shown. Last 7 days uses the source’s weekly window.</p>
+    <dl>
+      <dt>Views gained</dt><dd>Views at the cutoff minus views at the start. A video first uploaded inside the measured period starts at zero. Likes gained use the same method when available. YouTube Shorts charts only count videos uploaded in the last 7 days.</dd>
+      <dt>Source coverage</dt><dd>Each chart ranks up to 15 items from the indicated source sample. Some sources cover new uploads only.</dd>
+      <dt>YouTube Shorts by country</dt><dd>Each country charts channels that set it as their country. A channel with no country set counts for Korea, Japan or Thailand when its titles are written in that language. Country totals add up only the videos from that country’s channels. YouTube does not publish where viewers live, so those views can come from any country.</dd>
+      <dt>Instagram hashtags</dt><dd>A tag ranks by the view gains on sampled Reels that show it in their captions. Idol and fandom content is filtered before totaling views. A Reel counts once per tag and can appear under multiple tags. Reel details link to the original posts and their country evidence when available.</dd>
+      <dt>Instagram songs</dt><dd>The Global daily chart keeps the order of Instagram’s trending audio list, read once a day. It has no view counts.</dd>
+      <dt>TikTok hashtags</dt><dd>Hashtag views come from the selected market and reporting period. GLOBAL adds up the countries we can read, counting a hashtag only where it is on that country’s trending list. Open a hashtag to see its videos.</dd>
+      <dt>Shorts memes</dt><dd>A meme’s position combines its place by total views gained and its place by number of tracked videos, weighted equally. The chart shows memes only, in both the Videos and Memes views. Named memes, challenges and shared joke formats such as “POV” count. A meme needs videos from at least two channels worldwide, and at least one local channel to rank in a country. When a country has fewer than 10, memes marked Worldwide fill the rest without a view count, because no local channel has a measured video yet.</dd>
+      <dt>Original videos</dt><dd>Watch opens the post on its platform. The upload date comes from the cited source when available.</dd>
+    </dl>
+  </dialog>
+
+  <dialog id="video-dialog" class="watch-dialog" aria-labelledby="video-title">
+    <div class="dialog-heading">
+      <div><p id="video-platform" class="video-platform-label"></p><h2 id="video-title"></h2></div>
+      <button class="icon-button" type="button" data-close-video aria-label="Close video" autofocus><span data-icon="close" aria-hidden="true"></span></button>
+    </div>
+    <div class="video-actions"><a id="video-original" class="original-link" target="_blank" rel="noopener noreferrer">Open original</a><p>Use the original if the embedded video won’t play.</p></div>
+    <div id="video-stage" class="video-stage"></div>
+  </dialog>
+  <dialog id="photo-manager" class="photo-manager" lang="ko" aria-labelledby="photo-manager-title">
+    <div class="dialog-heading">
+      <h2 id="photo-manager-title">사진 관리</h2>
+      <button class="icon-button" type="button" id="close-photo-manager" aria-label="사진 관리 닫기"><span data-icon="close" aria-hidden="true"></span></button>
+    </div>
+    <div id="photo-manager-content"></div>
+  </dialog>
+</body>
+</html>
